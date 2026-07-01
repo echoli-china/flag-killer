@@ -12,7 +12,13 @@
       "Bash(ls ~/.ssh/id_*.pub 2>&1)",
       "Read(//Users/sto/.ssh/**)",
       "Bash(ssh-keygen -t ed25519 -C \"sto@ltMacBook-Air.local\" -f ~/.ssh/id_ed25519 -N \"\")",
-      "Bash(cat ~/.ssh/id_ed25519.pub)"
+      "Bash(cat ~/.ssh/id_ed25519.pub)",
+      "Bash(curl -sI https://echoli-china.github.io/flag-killer/index.html)",
+      "Bash(curl -s https://api.github.com/repos/echoli-china/flag-killer)",
+      "Bash(python3 -c \"import sys,json; d=json.load\\(sys.stdin\\); print\\('default_branch:', d.get\\('default_branch'\\)\\); print\\('private:', d.get\\('private'\\)\\)\")",
+      "Bash(curl -s https://api.github.com/repos/echoli-china/flag-killer/pages)",
+      "Bash(curl -s https://api.github.com/repos/echoli-china/flag-killer/git/trees/main)",
+      "Bash(python3 -c \"import sys,json; d=json.load\\(sys.stdin\\); [print\\(t['path'], t['type']\\) for t in d['tree']]\")"
     ]
   }
 }
